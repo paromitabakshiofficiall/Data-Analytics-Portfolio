@@ -1,0 +1,99 @@
+# Superstore Business Intelligence Dashboard | Power BI
+
+## Project Overview
+
+This project focuses on analyzing Superstore business data using Microsoft Power BI to understand overall business performance, customer behaviour, product performance, sales trends and profitability.
+
+The dashboard provides interactive visualizations and key performance indicators (KPIs) to help understand business performance and support data-driven decision-making.
+
+## Objectives
+
+- Analyze overall sales and profit performance.
+- Understand customer purchasing behaviour.
+- Identify high-performing product categories.
+- Compare regional sales and profitability.
+- Analyze shipping methods and customer segments.
+- Identify important business trends and insights.
+
+## Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
+- Microsoft Excel
+- Data Visualization
+- Data Cleaning and Transformation
+
+## Dashboard Pages
+
+### Page 1: Executive Overview
+
+This page provides a summary of overall business performance.
+
+Key KPIs:
+- Total Sales
+- Total Quantity
+- Total Profit
+- Total Customers
+- Total Orders
+- Profit Margin
+- Average Shipping Days
+
+Visualizations:
+- Monthly Sales Trend
+- Yearly Sales Comparison
+- Sales by Region
+- Profit by Region
+- Profit by Segment
+- Sales by Category
+- Top 10 Products by Sales
+- Key Business Insights
+
+### Page 2: Customer & Product Analysis
+
+This page focuses on customer distribution and product performance.
+
+Key KPIs:
+- Total Customers
+- Total Orders
+- Average Order Value
+- Average Shipping Days
+- Total Products
+
+Visualizations:
+- Customer Distribution by Segment
+- Sales by Customer Segment
+- Profit by Sub-Category
+- Sales by Ship Mode
+
+## Key Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- Data Modeling
+- DAX Measures
+- KPI Development
+- Interactive Dashboard Design
+- Data Visualization
+- Business Intelligence
+
+## Design Theme
+
+The dashboard uses a clean and modern visual design with a consistent colour palette.
+
+Primary Theme: Deep Coral (#B8063D)
+
+The second dashboard page uses a light green colour palette.
+
+## Project Structure
+
+- Dashboard: Power BI report file.
+- Screenshots: Dashboard previews.
+- Dataset: Source data (where redistribution is permitted).
+- Documentation: Project details and insights.
+
+## Conclusion
+
+This project demonstrates the use of Power BI to transform raw business data into meaningful visual insights.
+
+It helped develop practical skills in data analysis, visualization, DAX calculations and business intelligence reporting.
